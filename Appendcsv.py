@@ -11,7 +11,7 @@ def append_csv(file1, file2, output_file):
     # Save to new file
     combined_sorted.to_csv(output_file, index=False, header=False)
     
-file1 = Path(r"C:\Users\conti\Desktop\Magistrale\ComplexSystems\Code\Scaled\K0_035\K0_035_Y0_530_0_550_20_ZGBScaled50.csv")
-file2 = Path(r"C:\Users\conti\Desktop\Magistrale\ComplexSystems\Code\Scaled\K0_035\K0_035_Supplementary_ZGBScaled50.csv")
-output_file = Path(r"C:\Users\conti\Desktop\Magistrale\ComplexSystems\Code\Scaled\K0_035\K0_035_Full50.csv")
+file1 = Path(r"")
+file2 = Path(r"")
+output_file = Path(r"")
 append_csv(file1, file2, output_file)
